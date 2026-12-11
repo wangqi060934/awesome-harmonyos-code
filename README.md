@@ -17,6 +17,7 @@ A list of awesome open source HarmonyOS projects.
 - [KDAuth](https://github.com/kdada/Authenticator) - 2FA Authenticator for HarmonyOS Next
 - ~~[Aigis](https://github.com/iamhyc/Aigis)~~ - TOTP 2FA Authenticator for HarmonyOS NEXT (已停止开发)
 - [KeePassHO](https://github.com/aimilin6688/KeePassHO) - 密码管理
+- [Homowarden](https://github.com/DreamistW/Homowarden) - 鸿蒙原生 Bitwarden 客户端，支持官方和自托管密码库
 
 ## Image
 - [Pixiv](https://github.com/bgli100/pixez-flutter-ohos) - 支持免代理直连及查看动图的第三方Pixiv flutter客户端
